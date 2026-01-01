@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Chat - Demo</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<div id="app">
+		<header class="topbar">
+			<div class="brand">Chat Demo</div>
+			<div class="controls">
+				<input id="search" placeholder="Pesquisar amigos..." />
+				<button id="addFriendBtn">Adicionar amigo</button>
+				<button id="logoutBtn">Sair</button>
+			</div>
+		</header>
+
+		<main class="main">
+			<aside class="friends">
+				<div class="friends-header">
+					<h3>Amigos <span id="onlineCount" class="badge">0 online</span></h3>
+				</div>
+				<ul id="friendsList" class="friends-list"></ul>
+			</aside>
+
+			<section class="chat-area">
+				<div id="welcome" class="welcome">Faça login ou registre-se para começar.</div>
+			</section>
+		</main>
+	</div>
+
+	<div id="authModal" class="modal">
+		<div class="modal-content">
+			<h2 id="authTitle">Entrar</h2>
+			<div class="field"><label>Usuário</label><input id="username" /></div>
+			<div class="field"><label>Senha</label><input id="password" type="password" /></div>
+			<div class="actions">
+				<button id="loginBtn">Entrar</button>
+				<button id="registerBtn">Registrar</button>
+			</div>
+			<p id="authMsg" class="msg"></p>
+		</div>
+	</div>
+
+	<div id="addFriendModal" class="modal small">
+		<div class="modal-content">
+			<h3>Adicionar amigo</h3>
+			<div class="field"><label>Nome do usuário</label><input id="friendName" /></div>
+			<div class="actions">
+				<button id="confirmAdd">Adicionar</button>
+				<button id="cancelAdd">Cancelar</button>
+			</div>
+			<p id="addMsg" class="msg"></p>
+		</div>
+	</div>
+
+	<script src="app.js"></script>
+</body>
+</html>

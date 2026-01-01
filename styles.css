@@ -1,0 +1,31 @@
+:root{--bg:#f4f6f8;--accent:#2b7cff;--muted:#6b7280;--card:#ffffff}
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:#111}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:var(--card);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.brand{font-weight:700}
+.controls{display:flex;gap:8px;align-items:center}
+.controls input{padding:8px;border:1px solid #ddd;border-radius:6px}
+.controls button{padding:8px 10px;border:none;background:var(--accent);color:#fff;border-radius:6px;cursor:pointer}
+.main{display:flex;gap:16px;padding:16px}
+.friends{width:280px}
+.friends-header{display:flex;justify-content:space-between;align-items:center}
+.friends-list{list-style:none;padding:0;margin:12px 0}
+.friends-list li{display:flex;justify-content:space-between;align-items:center;padding:10px;background:var(--card);border-radius:8px;margin-bottom:8px}
+.friend-left{display:flex;align-items:center;gap:10px}
+.avatar{width:36px;height:36px;border-radius:50%;background:#eee;display:inline-flex;align-items:center;justify-content:center;color:#666;font-weight:600}
+.name{font-weight:600}
+.status{font-size:12px;color:var(--muted)}
+.badge{background:#eef6ff;color:var(--accent);padding:4px 8px;border-radius:999px;font-size:12px}
+.chat-area{flex:1}
+.welcome{padding:24px;background:var(--card);border-radius:8px}
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.35)}
+.modal .modal-content{background:var(--card);padding:18px;border-radius:8px;width:320px}
+.modal.small .modal-content{width:280px}
+.modal .field{margin:8px 0}
+.modal label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+.modal input{width:100%;padding:8px;border:1px solid #ddd;border-radius:6px}
+.actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+.msg{color:#b91c1c;font-size:13px;min-height:18px}
+.online-dot{width:10px;height:10px;border-radius:50%;background:#16a34a;display:inline-block;margin-right:6px}
+.offline-dot{width:10px;height:10px;border-radius:50%;background:#9ca3af;display:inline-block;margin-right:6px}
+.hidden{display:none}
